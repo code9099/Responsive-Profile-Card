@@ -5,19 +5,26 @@ h1{
     text-align:center;
     color: black;
     font-family: 'Poppins', sans-serif;
+    background-color: thistle;
 }
 
-
 body{
-    background-color: rgb(179, 245, 220);
+    background-image: url('images/chrs.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center
+}
 
+audio {
+    color: aquamarine;
 }
 
 
 
 .profile-card{
     
-    background-color: white;
+    background-color:rgb(94, 201, 142);
     width: 300px;
     margin: 20px auto;
     padding: 20px;
@@ -62,6 +69,6 @@ body{
 }
 
 footer{
-    background-color: white;
+    background-color:thistle;
     text-align: center;
 }
